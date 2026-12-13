@@ -18,5 +18,5 @@
   <rect x="416" y="212" width="328" height="156" rx="12" fill="#eff6ff" stroke="#1d4f91" stroke-width="2.2"/>
   <text x="580" y="252" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a" font-family="system-ui, sans-serif">Key Competency Gains</text>
   <text x="580" y="286" text-anchor="middle" font-size="15" fill="#1d4f91" font-family="system-ui, sans-serif">+ Attitude Stability &amp; Landing Precision</text>
-  <text x="580" y="316" text-anchor="middle" font-size="15" fill="#1d4f91" font-family="system-ui, sans-serif">&minus; Cognitive Mental Workload</text>
+  <text x="580" y="316" text-anchor="middle" font-size="15" fill="#1d4f91" font-family="system-ui, sans-serif">&#8722; Cognitive Mental Workload</text>
 </svg>
