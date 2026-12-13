@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Semantic-aligned reinforced attention model for zero-shot learning diagram">
+  <rect width="800" height="450" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="28" width="744" height="394" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="52" y="50" width="214" height="34" rx="17" fill="#334155"/>
+  <text x="159" y="73" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff" font-family="system-ui, sans-serif">JCR Q1 · IF = 5.0 · IVC</text>
+  <text x="52" y="132" font-size="29" font-weight="700" fill="#0f172a" font-family="Georgia, serif">Semantic-Aligned Reinforced Attention</text>
+  <text x="52" y="166" font-size="20" fill="#334155" font-family="system-ui, sans-serif">Fine-Grained Visual-Semantic Alignment for Zero-Shot Learning</text>
+  <rect x="56" y="220" width="204" height="126" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="158" y="274" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b" font-family="system-ui, sans-serif">Visual Features</text>
+  <text x="158" y="302" text-anchor="middle" font-size="14" fill="#475569" font-family="system-ui, sans-serif">Regional Representations</text>
+  <rect x="298" y="220" width="204" height="126" rx="12" fill="#eff6ff" stroke="#1d4f91" stroke-width="2.2"/>
+  <text x="400" y="274" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a8a" font-family="system-ui, sans-serif">Reinforced Attention</text>
+  <text x="400" y="302" text-anchor="middle" font-size="14" fill="#1d4f91" font-family="system-ui, sans-serif">Attribute Alignment</text>
+  <rect x="540" y="220" width="204" height="126" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="642" y="274" text-anchor="middle" font-size="18" font-weight="700" fill="#14532d" font-family="system-ui, sans-serif">Unseen Classes</text>
+  <text x="642" y="302" text-anchor="middle" font-size="14" fill="#15803d" font-family="system-ui, sans-serif">Zero-Shot Generalization</text>
+</svg>

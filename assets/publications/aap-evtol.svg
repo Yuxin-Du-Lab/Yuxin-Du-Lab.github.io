@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="eVTOL Pilot Training Curricula Comparison diagram">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="url(#bg2)"/>
+  <rect x="28" y="28" width="744" height="394" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="52" y="50" width="218" height="34" rx="17" fill="#1d4f91"/>
+  <text x="161" y="73" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff" font-family="system-ui, sans-serif">JCR Q1 · IF = 7.4 · AAP</text>
+  <text x="52" y="132" font-size="29" font-weight="700" fill="#0f172a" font-family="Georgia, serif">Ab Initio eVTOL Pilot Training</text>
+  <text x="52" y="166" font-size="20" fill="#334155" font-family="system-ui, sans-serif">Regional Air Mobility Missions &amp; Simulator Curricula</text>
+  <rect x="56" y="212" width="320" height="156" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="216" y="252" text-anchor="middle" font-size="19" font-weight="700" fill="#334155" font-family="system-ui, sans-serif">Basic vs. Advanced Curricula</text>
+  <text x="216" y="286" text-anchor="middle" font-size="15" fill="#475569" font-family="system-ui, sans-serif">Tilt-Rotor Flight Simulation</text>
+  <text x="216" y="316" text-anchor="middle" font-size="15" fill="#475569" font-family="system-ui, sans-serif">Intercity RAM Flight Missions</text>
+  <rect x="416" y="212" width="328" height="156" rx="12" fill="#eff6ff" stroke="#1d4f91" stroke-width="2.2"/>
+  <text x="580" y="252" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a" font-family="system-ui, sans-serif">Key Competency Gains</text>
+  <text x="580" y="286" text-anchor="middle" font-size="15" fill="#1d4f91" font-family="system-ui, sans-serif">+ Attitude Stability &amp; Landing Precision</text>
+  <text x="580" y="316" text-anchor="middle" font-size="15" fill="#1d4f91" font-family="system-ui, sans-serif">&minus; Cognitive Mental Workload</text>
+</svg>
